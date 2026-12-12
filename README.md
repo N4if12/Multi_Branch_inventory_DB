@@ -12,3 +12,6 @@ A relational database architecture designed to manage inventory levels, sales tr
 1. Execute `schema.sql` to create tables and indexes.
 2. Execute `queries_and_triggers.sql` to set up automated triggers and views.
 3. Execute `seed_data.sql` to populate sample data and test low-stock alerts.
+
+4. ## Database Schema (ERD)
+![Database ERD](Multi_branches_Digram_.drawio.png)
